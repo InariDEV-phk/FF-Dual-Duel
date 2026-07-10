@@ -15,6 +15,19 @@ let turn = 0
 let damage = 0
 let message = ""
 
+const bgm = document.querySelector("#minigame-theme")
+bgm.volume = 0.15
+const musicPlayer = document.getElementById("music-player")
+const playMusic = () =>{
+  if(bgm.paused){
+    bgm.play();
+    musicPlayer.innerText = "Pause Music";
+  } else {
+    bgm.pause();
+    musicPlayer.innerText = "Play Music";
+  }
+}
+
 const playerHP = document.getElementById("player-hp")
 const enemyHP = document.getElementById("oponent-hp")
 const playerScore = document.getElementById("player-score")
@@ -439,7 +452,7 @@ const play = () => {
   
   } else if (turn % 2 !==0){
     if (!playerCard) {
-    alert ("Select a card first! Dum");
+    alert ("Select a card first!");
     return;
   }
 

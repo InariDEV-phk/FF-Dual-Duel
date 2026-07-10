@@ -137,3 +137,8 @@ button{
 .enemy-character, .e-battle-character{
     transform: scaleX(-1)
 }
+
+#music-player{
+    position: fixed;
+    bottom: 10px;
+}
