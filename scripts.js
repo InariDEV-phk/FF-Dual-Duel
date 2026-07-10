@@ -9,8 +9,8 @@ let enemyHandCards = []
 
 let playerPoints = 0
 let player2Points = 0
-let player1HP = 4000
-let player2HP = 4000
+let player1HP = 8000
+let player2HP = 8000
 let turn = 0
 let damage = 0
 let message = ""
@@ -52,8 +52,8 @@ const shuffleHand = () =>{
   enemyCard = ""
   selectedCard.innerText = ""
 
-  player1HP = 4000
-  player2HP = 4000
+  player1HP = 8000
+  player2HP = 8000
 
   playButton.style.display = "block"
   playerHP.innerHTML = `Player HP:${player1HP}`
