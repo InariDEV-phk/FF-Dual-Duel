@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Final Fantasy ~ Dual Duel ~</title>
+</head>
+<body>
+
+<button onclick = "play()" id="play-button" style="display: none;"></button>
+<button onclick = "shuffleHand()">Deal Hands</button>
+<p id="player-hp"></p>
+<p id="player-score"></p>
+<p id="oponent-hp"></p>
+<p id="enemy-score"></p>
+<p id="turn-order"></p>
+<p id="selected-card"></p>
+    <div id="fight-div">
+        <p id="fight-description"></p>
+        <p id="battle-result" style="color: lightskyblue;"></p>
+    </div>
+
+    <div id="card-div"></div>
+    <div id="enemy-card-div"></div>
+    
+
+</body>
+<script src="cardlist.js"></script>
+<script src="scripts.js"></script>
+</html>
